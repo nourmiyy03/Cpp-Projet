@@ -1,0 +1,16 @@
+# Fichiers objets compilés
+*.o
+
+# Exécutables
+*.exe
+
+# Fichiers de build
+*.obj
+*.dll
+*.a
+
+# Fichiers temporaires
+*.tmp
+*.bak
+*~
+
